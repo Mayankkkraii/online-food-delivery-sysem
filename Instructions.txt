@@ -1,0 +1,27 @@
+Instructions
+BACK END
+Download ORACLE 11G and above version.After installing it.
+
+ADD CREATE STMT
+
+ADD INSERT STMT
+
+QUERY
+Sample queries can be executed.
+
+JDBC
+Download ojdbc 7 from oracle website
+
+FRONT END
+Install NetBeans IDE 8 and JDK 1.8 and above.
+
+Download ojdbc6 for connectivity both front end and back end.
+
+DOWNLOAD OFD
+
+                                OR
+IMPORT FRONT END
+
+USE IMAGES FOR FRONT END.
+
+* for more details contact mayank Rai (0241dit252)
